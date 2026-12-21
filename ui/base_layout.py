@@ -5,7 +5,12 @@ def style_background_home():
         <style>
             .stApp{
                 background: #5865f2 !important;
-                }
+            }
+            .stApp div[data-testid="stColumn"]{
+                background-color:#E0E3EF !important;
+                padding:2.5rem !important;
+                border-radius: 5rem !important;
+            }
         </style>
                 """
             ,unsafe_allow_html=True)      

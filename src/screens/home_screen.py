@@ -1,5 +1,6 @@
 import streamlit as st
 from src.componants.header import header_home
+from src.componants.footer import footer_home
 from ui.base_layout import style_base_layout, style_background_home
 def home_screen():
 
@@ -21,3 +22,4 @@ def home_screen():
         if st.button("teacher portal"):
             st.session_state['login_type'] = "teacher"
             st.rerun()
+    footer_home()
